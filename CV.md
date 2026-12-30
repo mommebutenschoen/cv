@@ -83,9 +83,9 @@ Dipl. Ing. (MSc): Physikalische Ingenieurwissenshaft/Engineering Physics
 
 - Contract lecturer at the Università Ca'Foscari di Venezia in the PhD program "Science and Management of Climate Change" (2018-2020)
 - Supervision of PhD and MSc students at the universities of Venice and Bologna
-- Line manager of various scientists at the Plymouth Marine Laboratory and Fondazione Centre Euro-Mediterraneo sui Cambiamenti Climatici.
-- Supervision of two placement students (1 year full time placement in the 3rd year of the undergraduate program, 2008-2010).
-- Supervision of a scientific trainee (6 month) leading into a permanent position at Scientist level. (2010-2011)
+- Line manager and supervision of numerous scientists at the Plymouth Marine Laboratory and Fondazione Centre Euro-Mediterraneo sui Cambiamenti Climatici.
+- Lecturer on marine Carbon Dioxide Removal at the Coastal Resilience School of the Decade Collaborative Centre for Coastal Resilience
+- Lecturer on modelling of blue carbon ecosystems at the Future Earth Coasts Innovation & Technology Webinar Series
 - Lecturer on coupled models for marine ecosystem dynamics at the CE2COAST winter school in Lisbon 2022 and the SESAME summer school in Malta 2008.
 - Various Workshops on the use and development of the ecosystem models and their products within the CMEMS program, the EU FP7 project MEDINA for knowledge transfer to North African countries, the UK Shelf Seas Biogeochemistry and Marine Ecosystem Research Program as well as at the Korean Institute of Ocean Science and Technology.
 - Guest lectures at various universities (e.g. University of Edinburgh, Università di Pisa, Politecnico di Milano)
